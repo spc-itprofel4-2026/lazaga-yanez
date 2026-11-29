@@ -1,0 +1,20 @@
+{
+  "entity": "WeatherReading",
+  "marks": [
+    {
+      "target": "WeatherReading",
+      "mark": "tableName",
+      "value": "weather_readings_alternative"
+    },
+    {
+      "target": "city",
+      "mark": "size",
+      "value": 120
+    },
+    {
+      "target": "humidity",
+      "mark": "unique",
+      "value": true
+    }
+  ]
+}
